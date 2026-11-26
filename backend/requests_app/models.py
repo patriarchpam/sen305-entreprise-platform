@@ -85,6 +85,16 @@ class ServiceRequest(models.Model):
     def __str__(self):
         return f"{self.title} ({self.get_status_display()})"
 
+    def get_priority_display(self):
+        labels = {
+            1: "1 - Critical",
+            2: "2 - High",
+            3: "3 - Medium",
+            4: "4 - Low",
+            5: "5 - Very Low",
+        }
+        return labels.get(self.priority, str(self.priority))
+
 
 class WorkOrder(models.Model):
     service_request = models.OneToOneField(

@@ -9,3 +9,6 @@ backend/db.sqlite3
 .vscode/
 .idea/
 node_modules/
+cookies*.txt
+login*.html
+*.postman_environment.json
