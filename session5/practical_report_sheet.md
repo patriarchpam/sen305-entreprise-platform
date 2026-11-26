@@ -11,6 +11,7 @@
 | **Registration Number** | `VUG/SEN/24/12478` |
 | **Date** | 2026-11-26 |
 | **Branch** | `feature/drf-service-request-api` |
+| **Commit Hash** | `f84c2d6` |
 | **Django Version** | `5.2.18` |
 | **DRF Version** | `3.18.3` |
 | **Passing API Tests** | `13 / 13` API tests (`33 / 33` total tests in `requests_app.tests`) |
